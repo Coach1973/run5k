@@ -179,9 +179,9 @@ section{position:relative}
 .mapbox{position:sticky;top:96px;height:calc(100vh - 120px);min-height:560px;border-radius:24px;overflow:hidden;background:#0a1a3a;border:1px solid var(--line-d);box-shadow:0 30px 80px -30px #000}
 .mapbox svg{width:100%;height:100%;display:block}
 .rt{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.rt-10{stroke:#9adcff;stroke-width:9;opacity:.85}
+.rt-10{stroke:#9adcff;stroke-width:15;opacity:.95}
 .rt-5{stroke:var(--orange);stroke-width:11}
-.rt-21{stroke:#ff6f9c;stroke-width:7;opacity:.9}
+.rt-21{stroke:#ff4f8b;stroke-width:22;opacity:1}
 .rt-gold{stroke:#ffe08a;stroke-width:30;opacity:.32;filter:url(#glow)}
 .mapbox.hide21 .g21,.mapbox.hide10 .g10,.mapbox.hide5 .g5,.mapbox.hidegold .ggold{opacity:0}
 .g21,.g10,.g5,.ggold{transition:opacity .4s}
@@ -197,7 +197,7 @@ section{position:relative}
 .maptools button{background:rgba(7,20,46,.85);color:#fff;border:2px solid var(--line-d);border-radius:999px;padding:6px 16px;cursor:pointer;min-height:48px}
 .maptools button[aria-pressed="true"]{border-color:var(--orange);background:rgba(255,138,30,.2)}
 .maptools .k5::before{content:"";display:inline-block;width:18px;height:6px;border-radius:3px;background:var(--orange);margin-right:8px;vertical-align:middle}
-.maptools .k21::before{content:"";display:inline-block;width:18px;height:6px;border-radius:3px;background:#ff6f9c;margin-right:8px;vertical-align:middle}
+.maptools .k21::before{content:"";display:inline-block;width:18px;height:6px;border-radius:3px;background:#ff4f8b;margin-right:8px;vertical-align:middle}
 .maptools .k10::before{content:"";display:inline-block;width:18px;height:6px;border-radius:3px;background:#9adcff;margin-right:8px;vertical-align:middle}
 .maptools .gold::before{content:"";display:inline-block;width:18px;height:10px;border-radius:5px;background:#ffe08a;margin-right:8px;vertical-align:middle}
 .mapcard{position:absolute;left:14px;right:14px;bottom:14px;background:#fff;color:var(--ink);border-radius:16px;padding:16px 20px;z-index:2;box-shadow:0 20px 40px -10px #000;border-top:5px solid var(--orange);transition:opacity .3s,transform .3s}
@@ -590,7 +590,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
         </div>
         <svg id="map" viewBox="300 1250 600 1100" preserveAspectRatio="xMidYMid slice" role="img" aria-label="2027 順發公益路跑 5K、10K 與 21K 路線圖">
           <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
-          <image href="images/route-map-21k.webp" x="0" y="0" width="2200" height="3560"/>
+          <image href="images/route-map-full.webp" x="-900" y="0" width="4000" height="4300"/>
           <g class="ggold"><path id="pGold" class="rt rt-gold"/></g>
           <g class="g21"><path id="p21" class="rt rt-21"/></g>
           <g class="g10"><path id="p10" class="rt rt-10"/></g>
@@ -635,7 +635,12 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
         <article class="step" data-step="4">
           <span class="no">STATION 05</span>
           <h3>10K 延伸到美術館園區</h3>
-          <p>10K 繼續沿河北上到美術館一帶再折向東岸回程，沿途共 3 個補給點。21K 再往南延伸到前鎮，全長 21.3 公里，沿途共 5 個補給點、3 個救護站；粉紅色線就是 21K（依官方路線地圖描繪，非 GPS 精確軌跡）。</p>
+          <p>10K 繼續沿河北上到美術館一帶再折向東岸回程，全長 10.05 公里，沿途共 3 個補給點。<b style="color:#9adcff">藍色線</b>就是 10K 的完整路線。</p>
+        </article>
+        <article class="step" data-step="5">
+          <span class="no">STATION 06</span>
+          <h3>21K 一路向南到前鎮</h3>
+          <p>21K 先往北繞到三民區，再一路南下到前鎮折返，全長 21.3 公里，沿途共 5 個補給點、3 個救護站。<b style="color:#ff4f8b">粉紅色線</b>就是 21K（依官方路線地圖描繪，非 GPS 精確軌跡）。</p>
           <p class="warn">市集位置是規劃構想，不是已核准的攤位配置。實際位置、人流與安全動線，以主辦單位與主管機關核准為準；市集不得妨礙跑者、救護與緊急通道。</p>
           <p style="color:#9fb6d6">路線資料：官方 Ride with GPS 路線（5K #53374899、10K #53374870）；21K（#53374838）依官方路線地圖截圖描繪，位置為示意。底圖 © OpenStreetMap contributors。</p>
         </article>
@@ -1092,7 +1097,8 @@ $$(".reveal").forEach(function(el){var r=el.getBoundingClientRect(); if(r.top>in
     {xy:[520,1690],t:"B 區候選｜去程沿線",d:"跑者去程沿公園二路北上。沿線公園綠地與人行空間，可評估規劃與賽道安全分隔的市集攤位（待核准）。"},
     {xy:R.k5.pois[0].xy,t:"補給站 1｜建國橋一帶",d:"官方路線檔標示的補給點，5K 在此過河。最適合飲料、補給品牌試飲試吃。"},
     {xy:[742,1760],t:"黃金廊道｜愛河東岸",d:"5K、10K 回程都經過。家人可在對岸為跑者加油，也最適合品牌體驗區。"},
-    {xy:R.k10.pois[1].xy,t:"補給站 2｜美術館園區",d:"10K 的最北段，親子家庭友善的綠地環境。"}
+    {xy:R.k10.pois[1].xy,t:"補給站 2｜美術館園區",d:"10K 的最北段，親子家庭友善的綠地環境。"},
+    {xy:[1840.5,3356.2],t:"21K｜前鎮折返",d:"21K 最南端，沿途 5 個補給點、3 個救護站，是長距離跑者補給與加油的關鍵區。"}
   ];
   var hsG=$("#hss"), laser=$("#laser"), card=$("#mapcard");
   spots.forEach(function(s,i){
@@ -1117,10 +1123,11 @@ $$(".reveal").forEach(function(el){var r=el.getBoundingClientRect(); if(r.top>in
   // layer toggles
   $$("[data-layer]").forEach(function(b){b.onclick=function(){var on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);box.classList.toggle("hide"+b.dataset.layer.replace("5","5").replace("10","10"),!on)}});
   // viewBox tween — fit a region of interest to the box's current aspect
-  var REG={start:[360,1800,440,420],near:[340,1250,520,950],wide:[330,160,1700,3300]};
+  var REG={start:[360,1800,440,420],near:[340,1250,520,950],ten:[280,230,600,1920],wide:[330,160,1700,3300]};
   function fit(name){var r=REG[name],bw=box.clientWidth||1,bh=box.clientHeight||1,a=bw/bh;
     var x=r[0],y=r[1],w=r[2],h=r[3]*1.18; // extra room at the bottom for the info card
     if(w/h<a){var nw=h*a;x-=(nw-w)/2;w=nw}else{var nh=w/a;y-=(nh-h)/2*0.6;h=nh}
+    if(w<4000)x=Math.max(-900,Math.min(x,3100-w)); if(h<4300)y=Math.max(0,Math.min(y,4300-h));
     return [x,y,w,h]}
   var curName="near", vbCur=fit("near"), anim=null;
   function setVB(v){svg.setAttribute("viewBox",v.join(" "))}
@@ -1137,7 +1144,8 @@ $$(".reveal").forEach(function(el){var r=el.getBoundingClientRect(); if(r.top>in
     {vb:"near",f5:.42,f10:0,f21:0,gold:0,spot:1},
     {vb:"near",f5:.5,f10:0,f21:0,gold:0,spot:2},
     {vb:"near",f5:1,f10:0,f21:0,gold:1,spot:3},
-    {vb:"wide",f5:1,f10:1,f21:1,gold:1,spot:4}
+    {vb:"ten",f5:1,f10:1,f21:0,gold:0,spot:4},
+    {vb:"wide",f5:1,f10:1,f21:1,gold:0,spot:5}
   ];
   var g5=$("#pGold");
   function applyStep(i){
