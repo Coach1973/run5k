@@ -1,0 +1,167 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "IMG-001.png",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Wide cinematic photo at sunrise along the Love River in Kaohsiung, Taiwan: on the left, a stream of charity runners in colourful race bibs jogging along a riverside road separated by a clean low barrier; on the right, a lively row of white and navy canopy market booths with warm string lights, families with small children and grandparents strolling and sampling food. Calm river reflecting orange dawn sky, modern harbour city skyline in the distance. Leave the left 40% of the frame darker and less busy for headline text. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "清晨的愛河畔：左邊跑者沿賽道前進，右邊是一整排公益市集攤位，家人帶著孩子逛街；左側留暗給標題。",
+    "alt": "清晨愛河畔，跑者與公益市集並行的概念圖"
+  },
+  {
+    "id": "IMG-002",
+    "file": "IMG-002.png",
+    "section": "一般路跑 vs. 我們的路跑",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Eye-level photo of a Taiwanese family (parents, a toddler on shoulders, a grandmother) happily browsing a charity market booth tasting fresh fruit samples, while behind a neat waist-high barrier runners pass by in soft focus. Riverside park setting, morning sunlight, navy and sky-blue booth canopies with orange details. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "一家三代在市集攤位試吃水果，背景圍欄後有跑者經過，表現「陪跑的人也有地方去」。",
+    "alt": "家庭在公益市集攤位試吃，背景是經過的跑者"
+  },
+  {
+    "id": "IMG-003",
+    "file": "IMG-003.png",
+    "section": "三個區域",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Aerial drone photo at dawn of a mass start of thousands of runners on a wide waterfront road next to a harbour in Kaohsiung, Taiwan, start arch rendered as a plain navy inflatable arch without any lettering, warm sunrise light, long shadows, energetic but orderly crowd. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "空拍清晨起跑的人潮，代表 A 區賽事本身（跑道不設商業攤位）。",
+    "alt": "清晨港邊起跑的大批跑者空拍"
+  },
+  {
+    "id": "IMG-004",
+    "file": "IMG-004.png",
+    "section": "三個區域",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Long-lens photo looking down a riverside promenade in Kaohsiung lined on both sides with uniform white and navy canopy booths: food tasting, sports gear try-on, massage chairs, kids activity corner; visitors walking slowly with coffee cups; the race course visible on the far side behind a safety barrier. Morning light, orange pennant accents. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "愛河步道兩側整齊的攤位廊道，民眾慢慢逛，賽道在圍欄另一側。",
+    "alt": "河畔步道兩側整齊排列的公益市集攤位"
+  },
+  {
+    "id": "IMG-005",
+    "file": "IMG-005.png",
+    "section": "三個區域",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Festive finish-area photo near a harbour warehouse art district: finishers with medals hugging family, a small outdoor stage with blank navy backdrop, photographers and a video camera interviewing a runner, confetti in the morning air. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "終點區：完賽擁抱、舞台、媒體採訪，代表品牌曝光與成果發表。",
+    "alt": "終點慶祝、舞台與媒體採訪的熱鬧畫面"
+  },
+  {
+    "id": "IMG-006",
+    "file": "IMG-006.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Close, appetising square photo of a charity market food booth at a running event: hands passing cups of cold drinks, sliced local fruit (guava, pineapple), energy bars and coffee on a wooden counter, navy canopy overhead, morning sunlight. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "飲料、水果、能量棒、咖啡的試吃攤位特寫。",
+    "alt": "美食補給區攤位特寫"
+  },
+  {
+    "id": "IMG-007",
+    "file": "IMG-007.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Square photo of an outdoor brand experience pavilion at a sports festival: a sleek electric scooter and a small car displayed on a low platform with soft spotlights, visitors trying a product demo on a tablet, clean navy and white booth design without any logos. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "汽車、機車、3C 產品的戶外展示體驗。",
+    "alt": "品牌產品戶外展示體驗區"
+  },
+  {
+    "id": "IMG-008",
+    "file": "IMG-008.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Square photo of a sports recovery booth beside a running course: a physiotherapist giving a calf massage to a runner wearing a race bib, foam rollers and a running-shoe try-on wall in the background, bright morning light. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "運動按摩、物理治療、跑鞋試穿。",
+    "alt": "跑者接受運動按摩的恢復服務攤位"
+  },
+  {
+    "id": "IMG-009",
+    "file": "IMG-009.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Square photo of a children's activity corner at a riverside charity fair: kids running a tiny fun-run lane with cones, a face-painting table, parents cheering, soft play mats in sky blue and orange. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "小朋友迷你路跑、彩繪、親子遊戲。",
+    "alt": "親子遊戲與兒童迷你路跑區"
+  },
+  {
+    "id": "IMG-010",
+    "file": "IMG-010.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Square photo of a friendly professional consultation booth at an outdoor community fair: two advisors in smart-casual polo shirts talking with a young couple at a small round table with brochures (blank covers) and a tablet, navy canopy, relaxed morning atmosphere. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "保險、金融、法律、顧問在攤位與民眾面對面諮詢。",
+    "alt": "企業專業服務諮詢攤位"
+  },
+  {
+    "id": "IMG-011",
+    "file": "IMG-011.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Square photo of an interactive technology booth at an outdoor festival: visitors posing in front of a large screen photo booth, a creator filming with a smartphone gimbal, a VR headset demo, soft sky-blue LED glow mixing with daylight. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "AI、攝影、網紅、互動科技體驗。",
+    "alt": "AI 與互動科技體驗攤位"
+  },
+  {
+    "id": "IMG-012",
+    "file": "IMG-012.png",
+    "section": "市集七大分區",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Square photo of a charity showcase tent at a fun run: volunteers in plain navy T-shirts arranging donated goods and handwritten thank-you cards on a table, elderly and children smiling together, warm morning light. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "公益團體展示、志工與受助者互動，呈現善款去向。",
+    "alt": "公益團體成果展示帳篷"
+  },
+  {
+    "id": "IMG-013",
+    "file": "IMG-013.png",
+    "section": "企業資源共享中心",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Wide behind-the-scenes photo of an event production crew setting up at dawn by the river: technicians rigging stage lights and speakers, a large blank backdrop banner being raised, tents and folding tables being unloaded, a generator cart; organised, professional, golden-blue light. Leave the right third calmer for text. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "清晨搭舞台、架燈光音響、立大圖背板的工作團隊，代表活動資源都找得到。",
+    "alt": "清晨搭建舞台與燈光音響的活動團隊"
+  },
+  {
+    "id": "IMG-014",
+    "file": "IMG-014.png",
+    "section": "BNI 專業夥伴",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Photo of a small group of Taiwanese business professionals of different trades (a printer holding a fabric sample, a sound engineer with a cable, an event host with a microphone, a photographer) shaking hands and laughing together beside an event booth, morning light, navy and sky-blue tones. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "不同行業的專業夥伴握手合作，表現 BNI 分會資源互相引薦。",
+    "alt": "不同行業專業夥伴握手合作"
+  },
+  {
+    "id": "IMG-015",
+    "file": "IMG-015.png",
+    "section": "合作申請",
+    "type": "概念",
+    "ratio": "4:5",
+    "ref": "無",
+    "prompt": "Vertical photo at blue hour of a single empty white canopy booth on a riverside promenade in Kaohsiung, a folding table with a clipboard and a cup of coffee, the river and city lights softly blurred behind, a sense of invitation and opportunity, orange glow on the horizon. Keep the top 35% simple sky for text. Cohesive campaign look: early-morning blue-hour to sunrise light over Kaohsiung's Love River and harbour, deep navy and sky-blue palette with warm orange accents, documentary editorial photography, natural candid people of Taiwanese appearance, realistic, high detail, shallow depth of field. No text, no letters, no numbers, no logos, no brand marks, no watermark.",
+    "caption": "河畔一頂空著的攤位帳篷在等你進駐，代表「這個位置可以是你的」。",
+    "alt": "河畔等待進駐的空攤位"
+  }
+]

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1200" viewBox="0 0 960 1200">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2150"/><stop offset="1" stop-color="#07142e"/></linearGradient>
+<radialGradient id="r" cx=".75" cy=".2" r=".8"><stop offset="0" stop-color="#ff8a1e" stop-opacity=".28"/><stop offset=".6" stop-color="#ff8a1e" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#4cc3ff" fill-opacity=".22"/></pattern></defs>
+<rect width="960" height="1200" fill="url(#g)"/><rect width="960" height="1200" fill="url(#p)"/><rect width="960" height="1200" fill="url(#r)"/>
+<path d="M0 983.9999999999999 C 240.0 840.0, 432.0 1140.0, 672.0 960.0 S 912.0 840.0, 960 912.0" fill="none" stroke="#4cc3ff" stroke-opacity=".55" stroke-width="4" stroke-dasharray="16.0 10.666666666666666"/>
+<g transform="translate(336.0,384.0) scale(2.88)" fill="none" stroke="#bfe8ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 88S22 58 22 38a28 28 0 0 1 56 0c0 20-28 50-28 50Z"/><circle cx="50" cy="38" r="10"/></g>
+<rect x="38.4" y="38.4" width="288.0" height="72.0" rx="36.0" fill="#07142e" fill-opacity=".75" stroke="#4cc3ff" stroke-opacity=".5"/>
+<text x="182.4" y="87.35999999999999" text-anchor="middle" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-size="34.559999999999995" fill="#bfe8ff">示意圖 · IMG-015</text>
+</svg>

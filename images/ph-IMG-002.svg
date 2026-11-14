@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2150"/><stop offset="1" stop-color="#07142e"/></linearGradient>
+<radialGradient id="r" cx=".75" cy=".2" r=".8"><stop offset="0" stop-color="#ff8a1e" stop-opacity=".28"/><stop offset=".6" stop-color="#ff8a1e" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#4cc3ff" fill-opacity=".22"/></pattern></defs>
+<rect width="1200" height="900" fill="url(#g)"/><rect width="1200" height="900" fill="url(#p)"/><rect width="1200" height="900" fill="url(#r)"/>
+<path d="M0 738.0 C 300.0 630.0, 540.0 855.0, 840.0 720.0 S 1140.0 630.0, 1200 684.0" fill="none" stroke="#4cc3ff" stroke-opacity=".55" stroke-width="4.615384615384615" stroke-dasharray="20.0 13.333333333333334"/>
+<g transform="translate(465.0,261.0) scale(2.7)" fill="none" stroke="#bfe8ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="34" r="8"/><path d="M32 42v26M22 52h20M26 84l6-16 6 16"/><path d="M58 40l14-12 14 12M60 40v40h24V40"/></g>
+<rect x="36.0" y="36.0" width="270.0" height="67.5" rx="33.75" fill="#07142e" fill-opacity=".75" stroke="#4cc3ff" stroke-opacity=".5"/>
+<text x="171.0" y="81.9" text-anchor="middle" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-size="32.4" fill="#bfe8ff">示意圖 · IMG-002</text>
+</svg>
